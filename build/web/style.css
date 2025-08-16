@@ -1,0 +1,26 @@
+
+.navbar-custom {
+  background-color: #37475a;
+  font-weight: 500;
+}
+
+.navbar-brand {
+  font-size: 20px;
+  color: white;
+}
+
+.navbar-brand:hover {
+  color: yellow;
+}
+.navbar-custom,
+.navbar-custom .nav-link {
+  color: white;
+  font-size: 16px;
+}
+.navbar-custom .nav-link:hover {
+  color: yellow;
+}
+.myform {
+  box-shadow: rgba(0, 0, 0, 0.35) 0px 5px 15px;
+  background-color: #e6ffcc;
+}

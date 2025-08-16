@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project-private xmlns="http://www.netbeans.org/ns/project-private/1">
+    <editor-bookmarks xmlns="http://www.netbeans.org/ns/editor-bookmarks/2" lastBookmarkId="0"/>
+    <open-files xmlns="http://www.netbeans.org/ns/projectui-open-files/2">
+        <group>
+            <file>file:/D:/javabackend/Gadgethub2/web/removeProduct.jsp</file>
+            <file>file:/D:/javabackend/Gadgethub2/web/alert.js</file>
+            <file>file:/D:/javabackend/Gadgethub2/src/java/in/gadgethub1/servlet/ShippedItemServlet.java</file>
+            <file>file:/D:/javabackend/Gadgethub2/web/header.jsp</file>
+            <file>file:/D:/javabackend/Gadgethub2/web/updateProduct.jsp</file>
+            <file>file:/D:/javabackend/Gadgethub2/src/java/in/gadgethub1/servlet/LogoutServlet.java</file>
+            <file>file:/D:/javabackend/Gadgethub2/src/java/in/gadgethub1/servlet/UserHomeServlet.java</file>
+            <file>file:/D:/javabackend/Gadgethub2/src/java/in/gadgethub1/utility/MailMessage.java</file>
+            <file>file:/D:/javabackend/Gadgethub2/src/java/in/gadgethub1/servlet/LoginServlet.java</file>
+            <file>file:/D:/javabackend/Gadgethub2/src/java/in/gadgethub1/utility/AppInfo.java</file>
+            <file>file:/D:/javabackend/Gadgethub2/src/java/in/gadgethub1/servlet/LandingServlet.java</file>
+            <file>file:/D:/javabackend/Gadgethub2/src/java/in/gadgethub1/dao/implement/ProductDaoImpl.java</file>
+            <file>file:/D:/javabackend/Gadgethub2/src/java/in/gadgethub1/utility/JavaMailUtil.java</file>
+            <file>file:/D:/javabackend/Gadgethub2/src/java/in/gadgethub1/utility/IDUtil.java</file>
+            <file>file:/D:/javabackend/Gadgethub2/web/cartDetails.jsp</file>
+            <file>file:/D:/javabackend/Gadgethub2/web/payment.jsp</file>
+            <file>file:/D:/javabackend/Gadgethub2/web/UserHome.jsp</file>
+            <file>file:/D:/javabackend/Gadgethub2/web/index.jsp</file>
+            <file>file:/D:/javabackend/Gadgethub2/src/java/in/gadgethub1/servlet/RegistrationServlet.java</file>
+            <file>file:/D:/javabackend/Gadgethub2/web/orderDetails.jsp</file>
+            <file>file:/D:/javabackend/Gadgethub2/src/java/in/gadgethub1/servlet/ShowImageServlet.java</file>
+            <file>file:/D:/javabackend/Gadgethub2/src/java/in/gadgethub1/servlet/RemoveAllProductServlet.java</file>
+            <file>file:/D:/javabackend/Gadgethub2/src/java/in/gadgethub1/utility/DBUtil.java</file>
+            <file>file:/D:/javabackend/Gadgethub2/web/WEB-INF/web.xml</file>
+            <file>file:/D:/javabackend/Gadgethub2/src/java/in/gadgethub1/servlet/AddProductServlet.java</file>
+            <file>file:/D:/javabackend/Gadgethub2/src/java/in/gadgethub1/utility/MyAuthenticator.java</file>
+            <file>file:/D:/javabackend/Gadgethub2/src/java/in/gadgethub1/servlet/OrderServlet.java</file>
+            <file>file:/D:/javabackend/Gadgethub2/web/register.jsp</file>
+            <file>file:/D:/javabackend/Gadgethub2/src/java/in/gadgethub1/pojo/CartPojo.java</file>
+        </group>
+    </open-files>
+</project-private>
